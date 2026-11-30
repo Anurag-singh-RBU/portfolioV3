@@ -1,4 +1,3 @@
-
 "use client";
 
 import { cn } from "@/lib/utils";
@@ -85,7 +84,7 @@ function ProjectCard({
   };
 
   return (
-    <li className="group relative min-w-0 list-none">
+    <li className="group relative min-w-0 list-none px-2.5 sm:px-0">
       <Link
         href={href}
         onClick={handleClick}
@@ -95,7 +94,7 @@ function ProjectCard({
             rel: "noopener noreferrer",
           }
           : {})}>
-        <div className="border border-black/20 dark:border-white/20 flex flex-col items-start max-w-sm mx-auto p-4 relative h-[20rem]">
+        <div className="border border-black/20 dark:border-white/20 flex flex-col items-start max-w-sm mx-auto p-4 relative h-80">
           <Icon className="absolute h-6 w-6 -top-3 -left-3 dark:text-white text-black" />
           <Icon className="absolute h-6 w-6 -bottom-3 -left-3 dark:text-white text-black" />
           <Icon className="absolute h-6 w-6 -top-3 -right-3 dark:text-white text-black" />
